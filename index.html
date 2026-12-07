@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>12A3 — The Last Frame</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="12A3">12A3<span> / </span>ARCHIVE</a>
+      <span class="top-note">A CLASS PHOTO INVITATION</span>
+    </header>
+
+    <section class="hero" id="welcome">
+      <div class="hero-copy">
+        <p class="eyebrow">THE CLASS OF 2027 · VŨNG TÀU</p>
+        <h1>THE<br><em>LAST</em><br>FRAME<span class="period">.</span></h1>
+        <p class="intro">Một ngày, một khung hình.<br>Một thanh xuân không thể chụp lại lần hai.</p>
+        <div class="rule"></div>
+        <p class="micro">PRIVATE INVITATION — 12A3 KỈ YẾU CỦA VUA TUẤN MINH</p>
+      </div>
+
+      <div class="invite-panel">
+        <div class="panel-index"><span>01</span><span>GUEST CHECK-IN</span></div>
+        <div class="panel-content">
+          <div class="seal">12<br><small>A3</small></div>
+          <h2>You're on<br>the list?</h2>
+          <p class="muted">Nhập họ tên để mở lời mời chụp ảnh lớp.</p>
+          <form id="guest-form">
+            <label for="guest-name">HỌ VÀ TÊN</label>
+            <input id="guest-name" name="guest-name" type="text" placeholder="Tên của bạn..." autocomplete="name" required>
+            <button class="primary-btn" type="submit">KIỂM TRA LỜI MỜI <span>↗</span></button>
+          </form>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+          <p class="panel-foot">PLEASE ENTER YOUR NAME TO CONTINUE</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>12A3 — CLASS PHOTO DAY</span>
+      <span>MADE OF MEMORIES © 2027 MINH CON</span>
+    </footer>
+  </main>
+
+  <section class="modal" id="invitation-modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="close-btn" id="close-modal" aria-label="Đóng">×</button>
+      <div class="modal-topline"><span>12A3 / OFFICIAL INVITATION</span><span>NO. 001</span></div>
+      <div class="envelope-scene" id="envelope-scene">
+        <div class="envelope-hint">CHẠM ĐỂ MỞ THƯ</div>
+        <button class="envelope" id="open-envelope" aria-label="Mở phong bì">
+          <span class="envelope-back"></span>
+          <span class="letter">
+            <span class="letter-stamp">12A3</span>
+            <span class="letter-title">YOU'RE<br>INVITED</span>
+            <span class="letter-small">A DAY TO REMEMBER</span>
+          </span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="envelope-seal">12</span>
+        </button>
+      </div>
+
+      <article class="letter-content" id="letter-content">
+        <p class="eyebrow">A NOTE FOR <span id="recipient-name">OUR FRIEND</span></p>
+        <h2 id="modal-title">Let's make<br><em>history.</em></h2>
+        <p class="letter-lead">Có những ngày bình thường rồi sẽ trở thành ký ức đặc biệt.</p>
+        <p class="letter-body">12A3 trân trọng mời bạn cùng lưu giữ một trong những khoảnh khắc đáng nhớ nhất của tuổi học trò — ngày chúng ta cùng đứng chung trong một khung hình.</p>
+        <div class="details">
+          <div><span>DATE</span><strong id="event-date">[NGÀY CHỤP ẢNH]</strong></div>
+          <div><span>TIME</span><strong id="event-time">[GIỜ TẬP TRUNG]</strong></div>
+          <div><span>LOCATION</span><strong id="event-location">[ĐỊA ĐIỂM]</strong></div>
+          <div><span>DRESS CODE</span><strong id="event-dress">[TRANG PHỤC]</strong></div>
+        </div>
+        <p class="closing">Hẹn gặp bạn trong khung hình cuối cùng này.<br><strong>— 12A3</strong></p>
+        <div class="rsvp">
+          <p>BẠN SẼ THAM GIA CHỨ?</p>
+          <div class="rsvp-buttons">
+            <button class="yes-btn" id="rsvp-yes">TÔI SẼ ĐẾN ↗</button>
+            <button class="no-btn" id="rsvp-no">RẤT TIẾC, KHÔNG THỂ</button>
+          </div>
+          <p class="rsvp-message" id="rsvp-message" role="status" aria-live="polite"></p>
+        </div>
+      </article>
+      <div class="modal-bottom"><span>KEEP THIS MOMENT FOREVER</span><span>12A3 — 2027</span></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
